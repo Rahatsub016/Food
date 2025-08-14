@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Delivery - Online Food Delivery</title>
+    <style>
+        /* Reset default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #fff;
+            color: #333;
+        }
+
+        /* Header section */
+        header {
+            background-color: #f8d7b4; /* Peach color */
+            padding: 40px 0;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: #ff6f61;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #ff6f61;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #ff6f61;
+            color: #fff;
+            padding: 12px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero section */
+        .hero {
+            background-image: url('https://via.placeholder.com/1200x600?text=Delicious+Food'); /* Placeholder image */
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            text-align: center;
+            padding: 150px 0;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+        }
+
+        .hero .order-btn {
+            background-color: #ff6f61;
+            color: #fff;
+            padding: 12px 30px;
+            font-size: 1.2em;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero .order-btn:hover {
+            background-color: #e65a4c;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            text-align: center;
+            padding: 60px 0;
+            background-color: #f8d7b4;
+        }
+
+        .menu-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #ff6f61;
+        }
+
+        .menu-items {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .menu-item {
+            background-color: #fff;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-item h3 {
+            font-size: 1.8em;
+            color: #ff6f61;
+            margin-top: 20px;
+        }
+
+        .menu-item p {
+            font-size: 1em;
+            padding: 0 20px;
+            margin: 10px 0;
+            color: #555;
+        }
+
+        .menu-item .price {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #ff6f61;
+        }
+
+        .menu-item .order-btn {
+            background-color: #ff6f61;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .menu-item .order-btn:hover {
+            background-color: #e65a4c;
+        }
+
+        .menu-item:hover {
+            transform: scale(1.05);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 60px 20px;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #ff6f61;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 80%;
+            padding: 15px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact-form button {
+            background-color: #ff6f61;
+            color: #fff;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .contact-form button:hover {
+            background-color: #e65a4c;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Foodie Delivery</h1>
+        <p>Delicious Meals Delivered to Your Door</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Craving Something Delicious?</h1>
+        <p>Order your favorite meals, and we’ll deliver them fresh to your doorstep.</p>
+        <a href="#menu" class="order-btn">Browse Our Menu</a>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Pizza" alt="Pizza">
+                <h3>Pizza Margherita</h3>
+                <p>A classic with fresh mozzarella, basil, and tomato sauce.</p>
+                <div class="price">$12.99</div>
+                <a href="#" class="order-btn">Order Now</a>
+            </div>
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Burger" alt="Burger">
+                <h3>Cheeseburger</h3>
+                <p>A juicy beef patty with cheddar cheese, lettuce, and tomato.</p>
+                <div class="price">$9.99</div>
+                <a href="#" class="order-btn">Order Now</a>
+            </div>
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Pasta" alt="Pasta">
+                <h3>Spaghetti Bolognese</h3>
+                <p>Spaghetti served with a rich meat sauce.</p>
+                <div class="price">$14.99</div>
+                <a href="#" class="order-btn">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Foodie Delivery | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
